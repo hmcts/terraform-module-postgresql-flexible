@@ -316,19 +316,19 @@ variable "service_criticality" {
 variable "backup_vault_id" {
   description = "Resource ID of the Azure Data Protection Backup Vault."
   type        = string
-  default     = "/subscriptions/8999dec3-0104-4a27-94ee-6588559729d1/resourceGroups/mgmt-infra-prod-rg/providers/Microsoft.DataProtection/backupVaults/cnp-backup-vault"
+  default     = "/subscriptions/bf308a5c-0624-4334-8ff8-8dca9fd43783/resourceGroups/test-nick/providers/Microsoft.DataProtection/backupVaults/backup-vault-test"
 }
 
 variable "backup_vault_principal_id" {
   description = "Principal ID of the backup vault's managed identity. Update if vault is recreated."
   type        = string
-  default     = "cfc3a379-b0fa-4a91-bdb1-51948bde431f"
+  default     = "984b9bc4-cb7e-4c37-9503-92cbb01b9067"
 }
 
 variable "backup_policy_id" {
   description = "Resource ID of the backup policy within the backup vault."
   type        = string
-  default     = "/subscriptions/8999dec3-0104-4a27-94ee-6588559729d1/resourceGroups/mgmt-infra-prod-rg/providers/Microsoft.DataProtection/backupVaults/cnp-backup-vault/backupPolicies/postgresql-crit4-5"
+  default     = "/subscriptions/bf308a5c-0624-4334-8ff8-8dca9fd43783/resourceGroups/test-nick/providers/Microsoft.DataProtection/backupVaults/backup-vault-test/backupPolicies/backup-policy"
 }
 
 variable "manage_reader_role_on_rg" {
