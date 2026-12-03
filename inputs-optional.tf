@@ -19,7 +19,7 @@ variable "pgsql_admin_username" {
 variable "pgsql_sku" {
   description = "The PGSql flexible server instance sku"
   type        = string
-  default     = "GP_Standard_D2s_v3"
+  default     = "GP_Standard_D2s_v5"
 }
 
 variable "pgsql_storage_mb" {
